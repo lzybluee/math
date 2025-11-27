@@ -10,7 +10,7 @@ class Test:
         if equation:
             index = random.randint(0, len(numbers) - 2) if unknown else -1
             answer = numbers[index]
-            numbers[index] = '（  ）'
+            numbers[index] = '(  )'
         else:
             answer = numbers.pop()
             del signs[-1]
@@ -77,7 +77,7 @@ class Test:
             self.answers.append('＜,')
         else:
             self.answers.append('＝,')
-        return f'{exp_l} （  ） {exp_r}'
+        return f'{exp_l}  (  )  {exp_r}'
 
     def gen_word_problem(self, same=True):
         while True:
